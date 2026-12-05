@@ -1,6 +1,6 @@
 # Subramanian Pudukkottai Viswanathan
 
-AI-Researcher with research interests in AI and machine learning for
+Technical Lead with research interests in AI and machine learning for
 software-defined networking (SDN).
 
 My background is in network automation, routing and reliable distributed
@@ -9,14 +9,11 @@ behavior, improve operations and support better control decisions.
 
 ## Research interests
 
+- Graph neural networks for network topology, telemetry and control
 - AI and machine learning for SDN and network automation
-- Network telemetry, fault diagnosis and decision support
-- Model evaluation, reproducible experiments and reliable AI systems
-
-## Engineering background
-
-Python, BGP, YANG, configuration management, high availability and regression
-testing.
+- Token optimization and context compression for LLM applications
+- Retrieval-augmented generation and tool-using AI systems
+- Reproducible evaluation of accuracy, latency and cost
 
 ## Open source workspaces
 
