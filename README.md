@@ -11,6 +11,7 @@ behavior, improve operations and support better control decisions.
 
 - Graph neural networks for network topology, telemetry and control
 - AI and machine learning for SDN and network automation
+- Layer 3, Layer 4 and Layer 5 network automation
 - Token optimization and context compression for LLM applications
 - Retrieval-augmented generation and tool-using AI systems
 - Reproducible evaluation of accuracy, latency and cost
