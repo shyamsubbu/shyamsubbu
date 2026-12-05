@@ -1,6 +1,6 @@
 # Subramanian Pudukkottai Viswanathan
 
-Technical Lead with research interests in AI and machine learning for
+AI-Researcher  with research interests in AI and machine learning for
 software-defined networking (SDN).
 
 My background is in network automation, routing and reliable distributed
